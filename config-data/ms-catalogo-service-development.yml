@@ -18,4 +18,12 @@ spring:
     driver-class-name: org.postgresql.Driver
     url: jdbc:postgresql://localhost:5432/ms_catalogo
     username: postgres
-    password: ${DB_PASSWORD}
+    password: "${SPRING_DATASOURCE_PASSWORD:}"
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    hostname: localhost
+
